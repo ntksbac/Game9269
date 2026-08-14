@@ -1,0 +1,13 @@
+.body{
+    background-color: rgb(255, 128, 128);
+    text-align: center;
+    text-justify: auto;
+}
+.BG{
+    background-color: #93f598;
+}
+.img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
